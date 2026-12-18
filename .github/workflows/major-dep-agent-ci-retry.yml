@@ -33,7 +33,7 @@ permissions:
 
 jobs:
   retry:
-    uses: BohdanMoroz11/upkeep/.github/workflows/retry.yml@v0.1.0
+    uses: BohdanMoroz11/upkeep/.github/workflows/retry.yml@v0.1.1
     with:
       app-client-id: ${{ vars.DEP_AGENT_APP_CLIENT_ID }}
       app-slug: ${{ vars.DEP_AGENT_APP_SLUG }}
